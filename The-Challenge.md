@@ -1,0 +1,1 @@
+Challenge: particularly important in the context of the microfluidic technologies, especially 10X. This challenge has an important impact on identifying rare novel subpopulations and alternative paths in trajectories.  A good solution will enable to load more on 10X (cost saving).
